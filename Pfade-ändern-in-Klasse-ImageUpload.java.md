@@ -1,0 +1,1 @@
+In der Klasse ImageUpload.java sind statische Pfade angegeben, die auf mein Workspace Verzeichnis zutreffen. Diese einfach ersetzen durch den Namen deines Benutzers und des Workspaces in dem du arbeitest.
