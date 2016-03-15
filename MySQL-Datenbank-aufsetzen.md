@@ -6,6 +6,11 @@ Um die Datenhaltung zu simulieren brauchen wir eine MySQL Datenbank. Diese wird 
 4. Testen, ob Datenbank online ist mit [http://localhost:88/phpmyadmin/](http://localhost:88/phpmyadmin/)
 5. Eine Datenbank mit dem EXAKTEN Namen `sportfest` anlegen.
 6. Folgende Tabellen anlegen:
-   50meterlauf (ID serial, Vorname varchar, Nachname varchar, Geburtstag varchar, Zeit time, Verein varchar), 
-   100meterlauf (ID serial, Vorname varchar, Nachname varchar, Geburtstag varchar, Zeit time, Verein varchar), 
-   weitsprung (ID serial, Vorname varchar, Nachname varchar, Geburtstag varchar, Weite varchar, Verein varchar),
+   `50meterlauf (ID serial, Vorname varchar, Nachname varchar, Geburtstag varchar, Zeit time, Verein varchar), `
+   `100meterlauf (ID serial, Vorname varchar, Nachname varchar, Geburtstag varchar, Zeit time, Verein varchar), `
+   `weitsprung (ID serial, Vorname varchar, Nachname varchar, Geburtstag varchar, Weite varchar, Verein varchar),`
+   `admins (ID serial, username varchar, password varchar),`
+   `bilder (ID serial, src varchar, beschr varchar),`
+   `texts (ID serial, Header varchar, Content varchar),`
+   `termine (Nummer serial, Beschreibung varchar, Jugendsparte varchar, Ort varchar, Datum date, Uhrzeit time)`
+
